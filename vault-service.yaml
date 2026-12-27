@@ -4,6 +4,8 @@ server:
 spring:
   datasource:
     url: jdbc:mysql://localhost:3306/razorpay-vault-db
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD}
 
 vault:
   master-key: NqcfbJG1zkOfBsNF/wPmlLA7aaOvh9RCHTYYgY/9A2Q=
